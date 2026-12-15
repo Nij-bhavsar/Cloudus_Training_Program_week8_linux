@@ -61,7 +61,7 @@
 
 ### 1. Create an SSH key and send only the public key to the trainer.
 ```bash
-ssh-keygen -t ed25519 -C "220490131004.nij@gmail.com"
+ssh-keygen -t ed25519 -C "nij@gmail.com"
 ```
 Creates the key pair in `~/.ssh/`.
 ```bash
@@ -71,7 +71,7 @@ Shows the public key, which is the only one I send to the trainer.
 
 ### 2. Log in to the practice server with SSH.
 ```bash
-ssh nijbhavsar@192.168.1.100
+ssh -i nij nij@13.196.10.84
 ```
 Connects to the server over SSH.
 
@@ -164,9 +164,9 @@ Runs the script successfully.
 ### 8. Copy a file from my laptop to the server with `scp`
 Run this on my laptop (not on the server):
 ```bash
-scp hello.txt nijbhavsar@192.168.1.100:~/practice/
+scp -i nij sample.txt nij@13.196.10.84:~/practice/
 ```
-Copies `hello.txt` from my laptop to the `~/practice` folder on the server.
+Copies `sample.txt` from my laptop to the `~/practice` folder on the server.
 ```bash
 ls ~/practice
 ```
