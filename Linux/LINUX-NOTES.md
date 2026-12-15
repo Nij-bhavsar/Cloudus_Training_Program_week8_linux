@@ -161,5 +161,13 @@ Gives the file execute permission.
 ```
 Runs the script successfully.
 
-### 8. Copy a file from my laptop to the server with `scp`.
-Not practiced yet.
+### 8. Copy a file from my laptop to the server with `scp`
+Run this on my laptop (not on the server):
+```bash
+scp hello.txt nijbhavsar@192.168.1.100:~/practice/
+```
+Copies `hello.txt` from my laptop to the `~/practice` folder on the server.
+```bash
+ls ~/practice
+```
+Run on the server to check that the file arrived.
