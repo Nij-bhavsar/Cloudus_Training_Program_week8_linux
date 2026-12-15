@@ -1,4 +1,4 @@
-# LINUX-NOTES.md
+# LINUX-NOTES
 
 ## Commands I Practiced
 
